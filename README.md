@@ -5,13 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/khushveer-dara-298042295/" target="_blank">
-    <img src="https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://leetcode.com/u/Khushveer13/" target="_blank">
     <img src="https://img.shields.io/badge/-LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
   </a>
   <a href="https://khushveer13.github.io/" target="_blank">
+  <a href="https://khushveer-portfolio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/-PORTFOLIO-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
